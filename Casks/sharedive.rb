@@ -1,6 +1,6 @@
 cask "sharedive" do
-  version "4.5.0"
-  sha256 "cd55e3f01553bdc537db0a03faff4fbd88c8c1e4faf7eb7e19f1749e6b7d0ca5"
+  version "4.5.1"
+  sha256 "083e54b2f445f218f9794523240a44ab31bbf782efd4a64728a0b2d9488880b1"
 
   url "https://cyberpusa.com/sharedive/mac/sharedive-#{version}-macOS.zip"
   name "sharedive"
